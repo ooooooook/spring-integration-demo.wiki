@@ -1,1 +1,1 @@
-* [基本概念](./Concept.md)
+* [基本概念](Concept.md)
