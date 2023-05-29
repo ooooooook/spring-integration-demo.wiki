@@ -8,6 +8,8 @@ SI消息处理框架由三个基础部分组成：
 - 管道（Channel）
 - 端点（Endpoint）
 
+![](./assets/model.png)
+
 # 消息
 
 消息是框架进行数据处理和数据传递的基本单元，消息由 `header` 和 `payload` 组成。说明：
