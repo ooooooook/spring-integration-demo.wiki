@@ -124,4 +124,4 @@ this.postProcessors.put(BridgeTo.class, new BridgeToAnnotationPostProcessor());
 
 ### registerGatewayProxyInstantiationPostProcessor
 
-注册 `#gatewayProxyBeanDefinitionPostProcessor` ，默认注册的是 GatewayProxyInstantiationPostProcessor 实例，它会识别标注在接口上的 `@MessagingGateway` 注解然后做增强处理
+注册 `#gatewayProxyBeanDefinitionPostProcessor` ，默认注册的是 GatewayProxyInstantiationPostProcessor 实例，它会识别标注在接口上的 `@MessagingGateway` 注解然后做增强处理。它会为使用了@MessagingGateway的接口生成一个代理实现，代理实现类为 `AnnotationGatewayProxyFactoryBean` 
