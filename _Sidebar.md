@@ -1,3 +1,10 @@
 * [Home](./Home)
 * [基本概念](./Concept)
 * [注解说明](./Annotation)
+  * [注解配置例子](./Annotation#注解配置例子)
+  * [@EnableIntegration说明](Annotation#enableintegration说明)
+    * [registerDefaultConfiguringBeanFactoryPostProcessor](./Annotation#registerintegrationconfigurationbeanfactorypostprocessor)
+    * [registerIntegrationConfigurationBeanFactoryPostProcessor](./Annotation#registerintegrationconfigurationbeanfactorypostprocessor)
+    * [registerMessagingAnnotationPostProcessors](./Annotation#registermessagingannotationpostprocessors)
+    * [registerMessagingAnnotationPostProcessors](./Annotation#registergatewayproxyinstantiationpostprocessor)
+  * 
