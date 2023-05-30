@@ -32,19 +32,20 @@ SI消息处理框架由三个基础部分组成：
 - 点对点管道（point-to-point），管道最多对应一个消息接受者
 - 发布订阅管道（publish-subscribe），管道对应一个或多个消息接受者
 
+![](assets/2023-05-30-11-49-23-image.png)
+
 # 消息端点
 
 消息端点，是指一个消息处理的节点。端点之间可以通过管道连接从而实现复杂的数据处理流程。
 
 SI中内置的消息端点类型如下表：
 
-| 消息端点            | 描述       | 职责                                                                                                                                                 |
-| --------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Message Transformer | 消息转换   | 消息结构或内容转换                                                                                                                                   |
-| Message Filter      | 消息过滤   | 决定消息是否应该传输给OutputChannel                                                                                                                  |
-| Message Router      | 消息路由   | 负责决定下一个应该接收消息的OutputChannel                                                                                                            |
-| Splitter            | 消息切分   | 将从InputChannel接收到的消息按照一定规则切分成多个消息然后再传输给OutputChannel                                                                      |
-| Aggregator          | 消息聚合   | 将从InputChannel接收到的多个消息组合成一个消息然后再传输给OutputChannel                                                                              |
-| Service Activator   | 服务激活器 | 负责将service实例（某一方法）连接至消息系统。必须配置InputChannel，假如service方法有返回值，那么也需要配置OutputChannel                              |
+| 消息端点                | 描述    | 职责                                                                                        |
+| ------------------- | ----- | ----------------------------------------------------------------------------------------- |
+| Message Transformer | 消息转换  | 消息结构或内容转换                                                                                 |
+| Message Filter      | 消息过滤  | 决定消息是否应该传输给OutputChannel                                                                  |
+| Message Router      | 消息路由  | 负责决定下一个应该接收消息的OutputChannel                                                               |
+| Splitter            | 消息切分  | 将从InputChannel接收到的消息按照一定规则切分成多个消息然后再传输给OutputChannel                                      |
+| Aggregator          | 消息聚合  | 将从InputChannel接收到的多个消息组合成一个消息然后再传输给OutputChannel                                          |
+| Service Activator   | 服务激活器 | 负责将service实例（某一方法）连接至消息系统。必须配置InputChannel，假如service方法有返回值，那么也需要配置OutputChannel           |
 | Channel Adapter     | 管道适配器 | 负责消息管道与外部系统的连接，适配器可以是inbound（流入）或outbound（流出）。根据适配系统的不同，适配器会将相应对象（如HttpRequest、File）映射为消息 |
-
